@@ -1,5 +1,7 @@
 # Nail_duino : Simple and tiny Arduino Uno.
 
+![Nail Duino History](https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xtp1/t31.0-8/11856398_872975346106656_5370587125944077729_o.jpg)
+
 ### * Nail Duino is tiny type Arduino Uno compatible.<p>
 ### * Nail duino is upload arduino uno bootloader through the raspberry-pi.
  
