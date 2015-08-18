@@ -4,8 +4,8 @@
 
 ![Nail Duino](http://www.rasplay.org/wp-content/uploads/KakaoTalk_20150811_123012720.jpg)
 
-### Nail Duino is tiny type Arduino Uno compatible.<p>
-### Nail duino is upload arduino uno bootloader through the raspberry-pi.
+* Nail Duino is tiny type Arduino Uno compatible.<p>
+* Nail duino is upload arduino uno bootloader through the raspberry-pi.
 
 ![Nail Duino on the RaspberryPi](http://www.rasplay.org/wp-content/uploads/KakaoTalk_20150811_123008460-1024x677.jpg)
  
