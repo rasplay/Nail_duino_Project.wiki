@@ -2,8 +2,10 @@
 
 ![Nail Duino History](https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xtp1/t31.0-8/11856398_872975346106656_5370587125944077729_o.jpg)
 
-### * Nail Duino is tiny type Arduino Uno compatible.<p>
-### * Nail duino is upload arduino uno bootloader through the raspberry-pi.
+### Nail Duino is tiny type Arduino Uno compatible.<p>
+### Nail duino is upload arduino uno bootloader through the raspberry-pi.
+
+![Nail Duino on the RaspberryPi](http://www.rasplay.org/wp-content/uploads/KakaoTalk_20150811_123008460-1024x677.jpg)
  
 1. nail duino is have arduino uno all gpio pin and tiny smd atmega328p.
 1. nail duino power is used  that 3.3V ~ 5.0V.
