@@ -1,11 +1,12 @@
 # Nail_duino : Simple and tiny Arduino Uno.
-## * Nail Duino is tiny type Arduino Uno compatible.<p>
-## * Nail duino is upload arduino uno bootloader through the raspberry-pi.
+
+### * Nail Duino is tiny type Arduino Uno compatible.<p>
+### * Nail duino is upload arduino uno bootloader through the raspberry-pi.
  
-### 1. nail duino is have arduino uno all gpio pin and tiny smd atmega328p.
-### 1. nail duino power is used  that 3.3V ~ 5.0V.
-### 1. nail duino connect direct on the brad-board .
-### 1. nail duino can is used with connect on the various OS that microsoft window , linux , mac-osx, raspberrypi.
+1. nail duino is have arduino uno all gpio pin and tiny smd atmega328p.
+1. nail duino power is used  that 3.3V ~ 5.0V.
+1. nail duino connect direct on the brad-board .
+1. nail duino can is used with connect on the various OS that microsoft window , linux , mac-osx, raspberrypi.
 
 ![Alt Text](http://i2.wp.com/www.rasplay.org/wp-content/uploads/nail_duino_1.jpg)
 
