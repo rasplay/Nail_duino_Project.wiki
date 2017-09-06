@@ -16,14 +16,21 @@ Nail duino is upload arduino uno bootloader through the raspberry-pi.
 
 [![ScreenShot](http://www.rasplay.org/wp-content/uploads/25.jpg)](https://www.youtube.com/watch?v=vQyZlNaWGlg)
 
+```
 pi@openmake ~ $ git clone https://github.com/rasplay/nail_duino
-
+```
+```
 pi@openmake ~ $ cd nail_duino
-
+```
+```
 pi@openmake ~ $ chmod 744 nail_duino.sh
-
+```
+```
 pi@openmake ~ $ sudo ./nail_duino.sh
+```
 
-How to installed Arduino IDE 1.6.3 on the Raspbian with Nail Duino ? 
+## How to installed Arduino IDE 1.6.3 on the Raspbian with Nail Duino ? 
 
+```
 pi@openmake ~ $ sudo sh nail_duino_update.sh
+```
