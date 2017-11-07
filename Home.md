@@ -1,4 +1,4 @@
-today, I have gone public in the Nail-Duino pcb gerber file through our github site.
+Today, I have gone public in the Nail-Duino pcb gerber file through our github site.
 and will hope it that over imagination of them through my Nail-Duino.
 
 # Nail_duino : Simple and tiny Arduino Uno.
